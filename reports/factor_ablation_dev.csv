@@ -1,0 +1,7 @@
+Configuration,Removed Factor,Total Return (%),Net P&L (INR),Delta vs Baseline (pp),Max Drawdown (%),Sharpe,Profit Factor,Win Rate (%),Total Trades,Total Fees (INR)
+All 5 Factors (Baseline),None,6.47,6473.58,0.0,11.63,-0.58,1.23,30.0,20,1960.96
+Without Moving Averages (Trend),Moving Averages (Trend),14.39,14394.0,7.92,9.37,-0.32,1.54,33.33,21,2195.23
+Without RSI (Momentum),RSI (Momentum),7.82,7823.86,1.35,11.71,-0.53,1.3,28.57,21,2022.31
+Without MACD (Trend Strength),MACD (Trend Strength),5.52,5516.88,-0.96,12.58,-0.62,1.19,28.57,21,1969.94
+Without ATR (Volatility),ATR (Volatility),4.14,4138.05,-2.34,13.31,-0.64,1.14,27.27,22,2117.16
+Without Volume-Weighted Trend Consistency,Volume-Weighted Trend Consistency,5.98,5976.85,-0.5,10.28,-0.59,1.21,28.57,21,2116.29

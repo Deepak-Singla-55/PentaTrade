@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PentaTrade | Trade 10</title>
+<style>
+body{background:#0a0f1c;color:#f1f5f9;font:18px/1.5 system-ui;margin:6vh auto;padding:0 5%;max-width:760px}
+small,a,b{color:#38bdf8}h1{font-size:clamp(30px,5vw,48px);line-height:1.12}
+details{background:#111e33;border-radius:12px;margin:12px 0;padding:16px 24px}
+summary{cursor:pointer;font-weight:bold}strong{color:#fda4af}a{display:inline-block;margin-right:16px}
+</style>
+<small>PENTATRADE &nbsp; / &nbsp; RELIANCE.NS &nbsp; / &nbsp; HISTORICAL SIMULATION</small>
+<h1>Why did a 2% risk budget lose 2.16%?</h1>
+<p>Replay development trade 10. Open each step to follow the order.</p>
+<details open><summary>1 &nbsp; May 4, 2022 · BUY at the close?</summary>
+<p>The five factors scored <b>+33.9</b>, above the +20 threshold. Moving averages added 20.6 points and MACD added 15.1. ATR and volume consistency reduced the score. The close generated a signal. Execution waited until the next open.</p></details>
+<details><summary>2 &nbsp; May 5 · Size the order</summary>
+<p>The adjusted open was ₹1,233.52. With slippage the fill was ₹1,234.14. The tighter stop was the fixed 5% level of ₹1,172.43. After allowing for fees and stop slippage, the 2% budget allowed <b>32 shares</b>.</p></details>
+<details><summary>3 &nbsp; May 9 · The market opens below the stop</summary>
+<p>The opening price was ₹1,166.24. The simulated sale filled at ₹1,165.66 after slippage. With ₹76.79 in total fees the position lost <strong>₹2,268.18</strong>, or 2.164% of account equity. Selling at the stop would have overstated the result.</p></details>
+<details><summary>4 &nbsp; Did the strategy work overall?</summary>
+<p>Development earned 6.47% against 21.65% for buy and hold. Removing the custom volume factor lowered development return by 0.50 percentage points. Removing the moving averages increased it by 7.92 points.</p>
+<p>All four trades lost money in the previously viewed final period. The strategy lost 4.58% against a benchmark loss of 13.64%. Neither split reached the 8% monthly goal.</p></details>
+<a href="trades_dev.csv">Inspect the ledger</a><a href="PentaTrade_Backtest_Report.html">Read the report</a>
+</html>
